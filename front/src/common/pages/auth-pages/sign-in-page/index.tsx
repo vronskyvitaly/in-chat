@@ -27,12 +27,12 @@ export default function SignInPage() {
       })
 
       if (result?.error) {
-        setError('Invalid email or password')
+        setError('Неверная почта или пароль')
       } else {
         router.push(PATH.HOME)
       }
     } catch (error) {
-      setError('An error occurred during login')
+      setError('Не удалось войти. Попробуйте ещё раз')
       console.log(
         'Error occurred during login [src/common/pages/sign-in-page/index.tsx], more details in the logs',
         error

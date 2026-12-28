@@ -12,8 +12,8 @@ export type TCreatePostFormValues = {
 
 // Схема для react-hook-form
 export const createPostSchema = z.object({
-  title: z.string().min(1, { message: 'Title is required' }),
-  content: z.string().min(1, { message: 'Content is required' }),
+  title: z.string().min(1, { message: 'Укажите заголовок' }),
+  content: z.string().min(1, { message: 'Введите текст записи' }),
   image: z.any().optional() // Для файлов используем z.any()
 })
 

@@ -41,8 +41,8 @@ const SignUpPage = () => {
         const errorData = err as { data: { message?: string } }
         const errorMessage =
           errorData.data.message === 'A user with this email is already registered'
-            ? errorData.data.message
-            : 'Registration error'
+            ? 'Пользователь с такой почтой уже зарегистрирован'
+            : 'Не удалось зарегистрироваться. Попробуйте ещё раз'
         setError(errorMessage)
 
         // Устанавливаем новый таймаут и сохраняем его ID
@@ -53,7 +53,7 @@ const SignUpPage = () => {
 
         setTimeoutId(id)
       } else {
-        setError('Registration error')
+        setError('Не удалось зарегистрироваться. Попробуйте ещё раз')
         const id = setTimeout(() => {
           setError(null)
           setTimeoutId(null)
